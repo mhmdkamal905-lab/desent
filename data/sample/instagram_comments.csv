@@ -1,0 +1,31 @@
+comment,sentiment
+"Produk ini bagus sekali saya suka",Positive
+"Pelayanannya sangat memuaskan",Positive
+"Kontennya menarik dan informatif",Positive
+"Barangnya sesuai dengan deskripsi",Positive
+"Sangat puas dengan hasilnya",Positive
+"Kualitas produk sangat bagus",Positive
+"Admin sangat ramah dan cepat",Positive
+"Postingan ini sangat bermanfaat",Positive
+"Saya suka dengan pelayanan ini",Positive
+"Hasilnya sangat memuaskan sekali",Positive
+"Harganya terlalu mahal",Negative
+"Pelayanannya sangat buruk",Negative
+"Pengiriman barang sangat lambat",Negative
+"Saya kecewa dengan produk ini",Negative
+"Kualitas barang tidak sesuai",Negative
+"Produk yang diterima rusak",Negative
+"Admin tidak memberikan solusi",Negative
+"Pengalaman belanja sangat mengecewakan",Negative
+"Barangnya berbeda dari foto",Negative
+"Saya tidak puas dengan pelayanan",Negative
+"Produk sudah diterima",Neutral
+"Informasi sudah saya baca",Neutral
+"Terima kasih atas informasinya",Neutral
+"Bagaimana cara membelinya",Neutral
+"Postingan terbaru hari ini",Neutral
+"Apakah produk masih tersedia",Neutral
+"Lokasi toko berada di mana",Neutral
+"Informasi harga dapat dilihat di mana",Neutral
+"Saya ingin mengetahui detail produk",Neutral
+"Apakah tersedia pilihan lainnya",Neutral
